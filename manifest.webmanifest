@@ -1,0 +1,12 @@
+{
+  "name": "Cat Care Tracker",
+  "short_name": "CatCare",
+  "description": "Ημερολόγιο φροντίδας, φαρμάκων και υγείας για γάτες",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff7fb",
+  "theme_color": "#f78fbd",
+  "dir": "ltr",
+  "lang": "el",
+  "scope": "./"
+}
